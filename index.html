@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My First Store</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>My First Store</h1>
+  <p>Simple products ready to order.</p>
+
+  <div class="card">
+    <h3>Classic Hoodie</h3>
+    <p>$35</p>
+    <button onclick="addToCart('Classic Hoodie', 35)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <h3>Canvas Sneakers</h3>
+    <p>$55</p>
+    <button onclick="addToCart('Canvas Sneakers', 55)">Add to Cart</button>
+  </div>
+
+  <p id="cart-info">Cart: 0 items ($0)</p>
+  <button onclick="orderWhatsApp()">Order on WhatsApp</button>
+ <button onclick="clearCart()" class="clear-btn">Clear Cart</button>
+  
+  <script src="script.js">
+  </script>
+</body>
+</html>
+
